@@ -1,0 +1,9 @@
+.godot/
+export/
+*.apk
+*.aab
+*.exe
+*.x86_64
+*.dmg
+.DS_Store
+Thumbs.db
